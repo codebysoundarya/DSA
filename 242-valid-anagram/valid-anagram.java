@@ -1,11 +1,11 @@
 class Solution {
     public boolean isAnagram(String s, String t) {
 
-        s = s.toLowerCase();
-        t = t.toLowerCase();
+        // s = s.toLowerCase();
+        // t = t.toLowerCase();
 
-        s = s.replace(" ","");
-        t = t.replace(" ","");
+        // s = s.replace(" ","");
+        // t = t.replace(" ","");
 
         if(s.length() != t.length())
         {
